@@ -1,49 +1,49 @@
 {
   "schema": 1,
-  "latest": "1.15.1",
-  "released": "2026-11-26",
+  "latest": "1.16.0",
+  "released": "2026-12-11",
   "mandatory": false,
-  "notesUrl": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/tag/v1.15.1",
+  "notesUrl": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/tag/v1.16.0",
   "packages": {
     "2020": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R20.zip",
-      "sha256": "7d06a8216a873859725929844ff53b38d7438cdf1e2662b433843ec9d982e984",
-      "size": 12736460
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R20.zip",
+      "sha256": "0f4a9d5de63b2f8deb1350848fed61af342b80a29eb6c14af6eac52c177eca81",
+      "size": 13285059
     },
     "2021": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R21.zip",
-      "sha256": "fc79502f9430d062860c4b09225496490095d441fa09fb8504a899e20e1bd839",
-      "size": 12524821
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R21.zip",
+      "sha256": "a75071cc652c43ca188fcf89403db666805a2cf5970eaa83fe64b98c12b42110",
+      "size": 13097499
     },
     "2022": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R22.zip",
-      "sha256": "5e6df82427b444a5325486c2b18da15f59f65cf05996167be355909354b90d04",
-      "size": 12527304
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R22.zip",
+      "sha256": "024d80a902d4b73dcd574083dff9c043d9f6f5c92b9aca379974503d39ea7f7a",
+      "size": 13100177
     },
     "2023": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R23.zip",
-      "sha256": "1cfb3636d54dbe8b11953f0397c57c9ea20d7278c590848b76a63243adf3dcd0",
-      "size": 12528317
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R23.zip",
+      "sha256": "1d658124af28542727121e76d4a8420ed43013761f42e86fd2eea6db4879f2bf",
+      "size": 13099327
     },
     "2024": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R24.zip",
-      "sha256": "264d9fe677879dfdca911b496ac52af294d1aca102923b237d684348d28497b3",
-      "size": 12530189
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R24.zip",
+      "sha256": "72996bdc1ba5896d1d2f1f91bceb662768dec191c0a874e61ba3c081f15ccc97",
+      "size": 13101495
     },
     "2025": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R25.zip",
-      "sha256": "0f877844884af85d739f1073c3d81d3f79e4ea37414f6caa66d38b3a1b026fb9",
-      "size": 12099269
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R25.zip",
+      "sha256": "03e8b1b1ee3ebd7e32091ae6606f18940d4f8efc49ad53821d0ae4d2e8243a20",
+      "size": 12651716
     },
     "2026": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R26.zip",
-      "sha256": "b97fa3e3139c679c9e4d99747d5df17c15b3a02e8834a88dbbe18960b85d1af0",
-      "size": 12103038
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R26.zip",
+      "sha256": "8a039b8275c99b3c46eb23d06ceb1feed2cbf883d7ed8ff394a20acf787ce7cb",
+      "size": 12653666
     },
     "2027": {
-      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.15.1/MV_Addin-1.15.1-R27.zip",
-      "sha256": "63143326e4f16c89cb1fe6d31f29b169e864ce67616e54220804e562646a2bde",
-      "size": 11991444
+      "url": "https://github.com/BuiQuangHuy16/MV_Addin-releases/releases/download/v1.16.0/MV_Addin-1.16.0-R27.zip",
+      "sha256": "bcfb96e9b09d4f66be13bf7fafeff2946a96f2ec90db739b3d570366ba05cff6",
+      "size": 12541960
     }
   }
 }
